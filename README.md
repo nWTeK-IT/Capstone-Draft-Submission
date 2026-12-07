@@ -1,4 +1,39 @@
 # The Codenote
+## Capstone Draft Submission — December 6, 2026
+
+**Developer:** Jason Marsden  
+**Status:** Working portfolio draft prepared for peer review.  
+**Live website:** https://nwtek-it.github.io/Capstone-Draft-Submission/
+
+### Capstone Draft Requirements
+
+| Requirement | Status |
+| --- | --- |
+| At least two complete HTML pages with real content | Four pages verified in source: Home, About, Projects, Contact |
+| CSS styling and responsive layout | External stylesheet and mobile/tablet media queries implemented |
+| Basic WAVE accessibility check | Developer reports zero errors; remaining alerts documented below |
+| At least one JavaScript interaction | Hamburger navigation, book opening, notebook entries, form validation, and page-turn navigation implemented |
+| GitHub Pages deployment | Live URL designated above; final browser verification required before submission |
+
+### Accessibility and Revision Plan
+
+The developer reports zero WAVE errors. Remaining alerts include redundant links associated with the separate navigation systems and a skipped heading level on the About page. Both will be reviewed during final capstone revisions. The notebook heading will be corrected while preserving its intended typography. The duplicate image alt attribute identified in the source should also be checked during final cleanup.
+
+### Interactive Features
+
+The portfolio includes an animated book entrance, hamburger menu, dynamic notebook entries with removal controls, client-side contact form validation, public GitHub profile data fetched through the GitHub API, and notebook-style page navigation with transitions. Reduced-motion handling is implemented for the book opening and page navigation. The contact form is a front-end demonstration and does not deliver messages.
+
+### Next Steps
+
+- Confirm the published draft on desktop and mobile and test its interactions.
+- Gather structured peer feedback during the workshop.
+- Incorporate feedback into the final portfolio revision plan.
+- Refine notebook styling, page transitions, heading semantics, and navigation accessibility without compromising the design.
+
+---
+
+## Previous Development Documentation
+
 ## Homework 8 — Form with Validation & API Fetch
 
 **Status:** Homework 8 required form validation and bonus API implemented; functionality manually tested by the developer.
