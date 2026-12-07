@@ -11,16 +11,10 @@
 
 /* Give major headings the gothic Death Note look */
 h1.Typewrite,
-h3.Typewrite,
-#notebook h2.typewrite { 
+h3.Typewrite { 
     font-family: 'Death Note Font', sans-serif;
     color: var(--book-ink);    
     }
-
-#notebook h2.typewrite {
-    font-size: 1.17em;
-    margin-block: 1em;
-}
 
     /* Main website background */
 body {
